@@ -27,6 +27,8 @@ The output combines:
 
 Pifetch uses Python's standard library only. No third-party packages, installation dependencies, or virtual environments are required.
 
+Pifetch selects a logo from the distribution reported by `/etc/os-release`. Raspberry Pi OS/Raspbian, Debian, Ubuntu, Arch, and Fedora receive distribution-specific artwork; other distributions use the generic Pifetch logo.
+
 ## Preview
 
 Pifetch displays the ASCII logo and system information side by side in a compact terminal dashboard.
