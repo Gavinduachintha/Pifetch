@@ -13,12 +13,26 @@ def read_file(path, default="Unknown"):
 
 
 def get_os():
+    return get_os_data().get("PRETTY_NAME", "Linux")
+
+
+def get_os_data():
     data = {}
-    for line in Path("/etc/os-release").read_text().splitlines():
+    try:
+        lines = Path("/etc/os-release").read_text().splitlines()
+    except (OSError, UnicodeDecodeError):
+        return data
+
+    for line in lines:
         if "=" in line:
             key, value = line.split("=", 1)
-            data[key] = value.strip('"')
-    return data.get("PRETTY_NAME", "Linux")
+            data[key] = value.strip().strip('"')
+    return data
+
+
+def get_os_id():
+    data = get_os_data()
+    return data.get("ID", data.get("ID_LIKE", ""))
 
 
 def get_model():
