@@ -52,7 +52,6 @@ def main():
 
     print()
     print(
-        f"{green}●{reset} {gray}RASPBERRY PI ENGINEERING WORKSTATION{reset}"
     )
     print()
 
