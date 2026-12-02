@@ -34,22 +34,28 @@ Pifetch selects a logo from the distribution reported by `/etc/os-release`. Rasp
 Pifetch displays the ASCII logo and system information side by side in a compact terminal dashboard.
 
 ```text
-██████╗ ██╗███████╗███████╗████████╗     USER        │ pi
-██╔══██╗██║██╔════╝██╔════╝╚══██╔══╝     HOST        │ raspberrypi
-██████╔╝██║█████╗  █████╗     ██║        MODEL       │ Raspberry Pi 5 Model B Rev 1.0
-██╔═══╝ ██║██╔══╝  ██╔══╝     ██║        OS          │ Debian GNU/Linux 12 (bookworm)
-██║     ██║██║     ███████╗   ██║        KERNEL      │ 6.6.31+rpt-rpi-2712
-╚═╝     ╚═╝╚═╝     ╚══════╝   ╚═╝        ARCH        │ aarch64
-                                         SHELL       │ /bin/bash
-┌───────────────────────┐                UPTIME      │ 2d 4h 18m
-│  PI 5 // SYSTEM READY │                CPU         │ ARM ...
-│  [██████████] 100%    │                CPU FREQ    │ 2400 MHz
-└───────────────────────┘                CPU TEMP    │ 43.2 °C
-                                         LOAD        │ 0.18
-> initializing pifetch...                MEMORY      │ 812 MiB / 4096 MiB
-> access granted_                        DISK        │ 8.1 GB / 59.6 GB
-                                         INTERFACES  │ eth0, wlan0
-                                         IP ADDRESS  │ eth0: 192.168.1.20/24
+          ...::::            ::::...             USER        │ pi
+    ...::.;;+;;:;:...       .::;:;;+;:.:..       HOST        │ raspberrypi
+    ..++++++++++++++++.  .+++++++++++++++;..     MODEL       │ Raspberry Pi 5 Model B Rev 1.0
+    ..++++++++;.:+++++:. ++++++:.++++++++..      OS          │ Debian GNU/Linux 12 (bookworm)
+      .:++++++++++;..... .:..+++++++++++:..      KERNEL      │ 6.6.31+rpt-rpi-2712
+        ..:+++++++:.       ..++++++++....        ARCH        │ aarch64
+          ....::...:xXXXXXX+...::....            SHELL       │ /bin/bash
+          ....::...:xXXXXXX+...::....            UPTIME      │ 2d 4h 18m
+        .+XXXX+...XXXXXXXXXXX;..+XXXX+.          CPU         │ ARM ...
+      .;XXX+....::....:::....:::...+XXX;.        CPU FREQ    │ 2400 MHz
+      ......xXXXXXXXXX   xXXXXXXXXX+.....        CPU TEMP    │ 43.2 °C
+   .:xXX: xXXXXXXXXXXX;. XXXXXXXXXXXX..XXX;.     LOAD        │ 0.18
+   .XXXX:.XXXXXXXXXXXX:. XXXXXXXXXXXX..XXXX;     MEMORY      │ 812 MiB / 4096 MiB
+   xXXXx: ;XXXXXXXXXX+   .;XXXXXXXXXx..+XXXx     DISK        │ 8.1 GB / 59.6 GB
+  ..xXX.. ...:+x++..;xXXXXx;..:;+:... ..+Xx.     INTERFACES  │ eth0, wlan0
+  ..xXX.. ...:+x++..;xXXXXx;..:;+:... ..+Xx.     IP ADDRESS  │ eth0: 192.168.1.20/24
+    ...+XXX+..   .XXXXXXXXXXX+.. .:XXXXX+..
+      ;XXXXXXX;..:XXXXXXXXXXXx:.:XXXXXXXX
+      .;XXXXXXXX:.;XXXXXXXXXx..XXXXXXXXX:
+        ..XXXXXX:. ......... ..XXXXXX:...
+                 .XXXXXXXXXXX+..
+                 ..;xXXXXXX+:.
 ```
 
 *Example output from a Raspberry Pi 5. Hardware values and system details vary depending on the machine.*
